@@ -2,7 +2,7 @@
 
 A desktop app made with Python and Tkinter for viewing, unlocking and re-locking Steam achievements. It talks to the Steam client that is already running on your PC through the official Steamworks library, so you never enter a username or password.
 
-<!-- Add a screenshot of the app here: ![Screenshot](screenshot.png) -->
+<img width="1147" height="756" alt="steam achievement unlocker" src="https://github.com/user-attachments/assets/79c0eb95-5ed3-4e16-8968-2ff03b29802d" />
 
 ## Features
 
