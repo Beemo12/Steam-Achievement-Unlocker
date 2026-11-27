@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+# Valve's Steamworks library: not ours to share
+*.dll
+*.so
+*.dylib
+# Personal settings
+achievement_unlocker_config.json
